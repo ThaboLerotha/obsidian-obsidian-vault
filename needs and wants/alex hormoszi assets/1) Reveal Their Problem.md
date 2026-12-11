@@ -1,0 +1,4 @@
+1) Think “diagnosis.” These lead magnets work great when they reveal problems that get worse the longer you wait.   
+    ○   Example: You run a speed test that shows their website loads at 30% below the speed it should. You draw a clear line between where they should be and how much money they lose by being below standards.    
+    ○   Example: You do a posture analysis and show them what their posture should look like. You draw a clear line to what their pain-free life would look like if their posture were fixed and how you can help.   
+    ○   Example: You do a termite inspection that reveals what happens when the bugs eat their home. If they do have termites, you can get rid of them for cheaper than the cost of… another home. If they don’t, they can pay you to prevent the termites from coming to begin with! You can sell ‘em either way. Win-win!

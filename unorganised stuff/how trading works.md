@@ -1,0 +1,1 @@
+when trading rether tahn looking the business model and studying eher i is failing rather loke the tthen signale provided by the market ad asses whetehr thry are following the sigals form the market and then look at the business model and asses their failure to be sures ....or double sure 

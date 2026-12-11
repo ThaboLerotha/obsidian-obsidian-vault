@@ -1,0 +1,2 @@
+we have command rule and the leair fair .which the other the government has total control of economic activity aka communism/socialism  and the other is capitalism cpaitalism provides for where the market fails to act and thus making sure the economy is stable 
+ie.produces things thst would never be produced or produced at a low rate because of no incentive to the markt .competitiion results in a better economy because the efficiency of loss and profit for the overall economy becomes better 

@@ -1,0 +1,4 @@
+. You give full but brief access to your core offer. You can limit the number of uses, time they have access, or both. This works great when your core offer is a recurring solution to a recurring problem.    
+    ○   Example: You hook them up to your faster server and show their website loading at lightning speed. They get more customers from your faster load times. If they want to keep it, they need to keep paying you.  
+    ○   Example: You give a free adjustment for their bad posture and they experience relief. To get permanent benefits, they must buy more.    
+    ○   Example: Food, cosmetics, medicine, or any other consumables. Consumables, by nature, have limited uses and solve recurring problems... with recurring use. So single serving, “fun sized,” etc. samples are great lead magnets. It’s how Costco sells more food than other stores–they give out samples!

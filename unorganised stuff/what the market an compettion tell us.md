@@ -1,0 +1,1 @@
+the market {buyers and sellers} and competiion tells us what to do ...things lke copywriting are just the weapons we use to fight against orur competeition on things that have already been decided by th e market 

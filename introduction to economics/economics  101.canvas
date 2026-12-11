@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"a1bc0a4074997cec","x":-160,"y":-60,"width":250,"height":60,"type":"text","text":"economics"},
+		{"id":"36e3ebcc3610ab48","x":240,"y":-180,"width":400,"height":290,"type":"file","file":"unorganised stuff/What is economics.md"},
+		{"id":"cd289fb24a994d2f","x":800,"y":-235,"width":400,"height":400,"type":"file","file":"unorganised stuff/the economic problem.md"},
+		{"id":"e307688de1c4ee3d","x":1340,"y":-235,"width":400,"height":400,"type":"file","file":"unorganised stuff/List the categories of scarce resources and delineate the nature of society's economizing problem..md"},
+		{"id":"242bb925c456eb79","x":1860,"y":-235,"width":400,"height":400,"type":"file","file":"unorganised stuff/Explain how economic growth and international trade increase consumption possibilities..md"},
+		{"id":"a9b40bb1216454fe","x":240,"y":400,"width":400,"height":400,"type":"file","file":"unorganised stuff/what it is.md"},
+		{"id":"44234fae4e13d78e","x":-160,"y":570,"width":250,"height":60,"type":"text","text":"Economic  systems"},
+		{"id":"3f0e61a384d04a98","x":840,"y":400,"width":400,"height":400,"type":"file","file":"unorganised stuff/how they differ.md"}
+	],
+	"edges":[
+		{"id":"b02c4186b945cd01","fromNode":"a1bc0a4074997cec","fromSide":"right","toNode":"36e3ebcc3610ab48","toSide":"left"},
+		{"id":"fc1aa2333924e691","fromNode":"36e3ebcc3610ab48","fromSide":"right","toNode":"cd289fb24a994d2f","toSide":"left"},
+		{"id":"87a91232b0447952","fromNode":"cd289fb24a994d2f","fromSide":"right","toNode":"e307688de1c4ee3d","toSide":"left"},
+		{"id":"a36fe209cf94a208","fromNode":"a1bc0a4074997cec","fromSide":"bottom","toNode":"44234fae4e13d78e","toSide":"top"},
+		{"id":"7f866c4b05b977f5","fromNode":"44234fae4e13d78e","fromSide":"right","toNode":"a9b40bb1216454fe","toSide":"left"},
+		{"id":"1ade7151d73af6cd","fromNode":"e307688de1c4ee3d","fromSide":"right","toNode":"242bb925c456eb79","toSide":"left"},
+		{"id":"678a749dff95bf0d","fromNode":"a9b40bb1216454fe","fromSide":"right","toNode":"3f0e61a384d04a98","toSide":"left"}
+	]
+}

@@ -1,0 +1,3 @@
+
+	If your market is at the stage where they’ve heard all the claims, in all their extremes, then mere repetition or exaggeration won’t work any longer. What this market needs now is a new device to make all these old claims become fresh and believable to them again. In other words, A NEW MECHANISM—a new way to making the old promise work. A different process—a fresh chance—a brand-new possibility of success where only disappointment has resulted before.
+	Here the emphasis shifts from what the product does to HOW it works. Not accomplishment, but performance becomes dominant. The headline expands. The claim remains—but now it is reinforced by the mechanism that accomplishes it.

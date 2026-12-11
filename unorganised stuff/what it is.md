@@ -1,0 +1,1 @@
+Every society needs to develop an economic system—a par- ticular set of institutional arrangements and a coordinating mechanism—to respond to the economizing problem. The economic system has to determine what goods are produced, how they are produced, who gets them, how to accommodate change, and how to promote technological progress.

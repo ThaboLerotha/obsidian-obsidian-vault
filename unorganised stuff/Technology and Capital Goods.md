@@ -1,0 +1,1 @@
+ In the market system, competition, freedom of choice, self- interest, and personal reward provide the opportunity and motivation for technological advance.

@@ -1,0 +1,42 @@
+{
+	"nodes":[
+		{"id":"4c68e1d63ea50600","x":-1659,"y":1684,"width":840,"height":440,"color":"#0ad6ff","type":"group","label":"lead magnets"},
+		{"id":"6a57b40b30aaded8","type":"file","file":"needs and wants/alex hormoszi assets/Step 1.md","x":302,"y":792,"width":400,"height":400},
+		{"id":"7f87cfe65b1d4396","type":"file","file":"needs and wants/alex hormoszi assets/Seven Steps To Creating an Effective Lead Magnet.md","x":-209,"y":765,"width":400,"height":455},
+		{"id":"3fc01a5100d5714d","type":"file","file":"needs and wants/alex hormoszi assets/You get more customers by getting.md","x":-213,"y":134,"width":400,"height":400},
+		{"id":"d53a717e4f9f85e9","type":"text","text":"alex hormozi","x":-140,"y":-40,"width":250,"height":60},
+		{"id":"e85bd4120295a4d8","type":"text","text":"Make lead magnet first.\nHow to make a lead magnet","x":-136,"y":611,"width":250,"height":60},
+		{"id":"bd1555838e73114a","type":"text","text":"A lead magnrt purpose is to sell the next probem in the sequence ....basically to uosell or crossell the next necesssary step to complete the entire thing","x":208,"y":560,"width":494,"height":111,"color":"1"},
+		{"id":"05c4d72acb5de8f7","type":"text","text":"defintions ","x":682,"y":-308,"width":318,"height":103,"color":"1"},
+		{"id":"48e7fbd52db1e9d8","type":"text","text":"ask chat gpt","x":682,"y":-205,"width":318,"height":85,"color":"5"},
+		{"id":"b35954fb7a808c02","type":"text","text":"the only difference between this and cold outreacgh is the fact that you have to manually look for engaged leads but with leadf magnets they reveal themselves ","x":-777,"y":614,"width":250,"height":226,"color":"3"},
+		{"id":"a8acad775529beb3","type":"text","text":"personal notes","x":682,"y":-120,"width":318,"height":80,"color":"3"},
+		{"id":"40570872c92212df","type":"text","text":"also simmilar in the sense taht it tells me what my first followup call should accomplish with the cold outreached cleads","x":-1239,"y":671,"width":250,"height":169,"color":"3"},
+		{"id":"a66e521cb8b3cf5d","type":"text","text":"Do an economic anaylisis of what they are struggling with","x":377,"y":1520,"width":250,"height":84},
+		{"id":"6d2fb5dee2a541ef","type":"text","text":"ask chat gpt about teh relationship with stagees of awareness and how lead magnets are supposed to be given to what kind of people ","x":252,"y":1664,"width":250,"height":80,"color":"5"},
+		{"id":"e3d3598690395512","type":"file","file":"needs and wants/alex hormoszi assets/1) Reveal Their Problem.md","x":302,"y":1963,"width":400,"height":400,"color":"6"},
+		{"id":"d4f1a6ec7850e151","type":"file","file":"needs and wants/alex hormoszi assets/2) Samples And Trials.md","x":760,"y":1963,"width":400,"height":400,"color":"6"},
+		{"id":"ed10aa2bb72da46c","type":"file","file":"needs and wants/alex hormoszi assets/my lead magnet.md","x":1240,"y":1963,"width":400,"height":400,"color":"6"},
+		{"id":"9da33c6dd006eb61","type":"text","text":"![[Pasted image 20261126152919.png]]","x":1720,"y":1963,"width":250,"height":192},
+		{"id":"2a8d28901b78a379","x":-1364,"y":1562,"width":250,"height":60,"color":"#05e2ff","type":"text","text":"my lead  magnet "},
+		{"id":"764d1201640ae4af","x":-1639,"y":1704,"width":400,"height":400,"type":"file","file":"needs and wants/alex hormoszi assets/email.md"},
+		{"id":"cabedb6747ebefe1","x":-1239,"y":1704,"width":400,"height":400,"type":"file","file":"needs and wants/alex hormoszi assets/ads.md"}
+	],
+	"edges":[
+		{"id":"ed510b382bf548ab","fromNode":"d53a717e4f9f85e9","fromSide":"bottom","toNode":"3fc01a5100d5714d","toSide":"top"},
+		{"id":"dd3f77b4498a4d67","fromNode":"3fc01a5100d5714d","fromSide":"bottom","toNode":"e85bd4120295a4d8","toSide":"top"},
+		{"id":"a1ff79eaf6c15e16","fromNode":"e85bd4120295a4d8","fromSide":"bottom","toNode":"7f87cfe65b1d4396","toSide":"top"},
+		{"id":"e465423b300eecd0","fromNode":"7f87cfe65b1d4396","fromSide":"right","toNode":"6a57b40b30aaded8","toSide":"left"},
+		{"id":"1edd2abc55adc730","fromNode":"6a57b40b30aaded8","fromSide":"bottom","toNode":"a66e521cb8b3cf5d","toSide":"top","color":"3","label":"reasearch comepetitors first to know what not covered and then cover and sell it low "},
+		{"id":"4a4da649777664be","fromNode":"a66e521cb8b3cf5d","fromSide":"bottom","toNode":"e3d3598690395512","toSide":"top"},
+		{"id":"414df89f12cda495","fromNode":"a66e521cb8b3cf5d","fromSide":"bottom","toNode":"d4f1a6ec7850e151","toSide":"top"},
+		{"id":"a80c4d12d9c06dbd","fromNode":"a66e521cb8b3cf5d","fromSide":"bottom","toNode":"6d2fb5dee2a541ef","toSide":"top"},
+		{"id":"f6815799c0c6a25d","fromNode":"a66e521cb8b3cf5d","fromSide":"bottom","toNode":"ed10aa2bb72da46c","toSide":"top"},
+		{"id":"9dc4d9beb1701959","fromNode":"e85bd4120295a4d8","fromSide":"right","toNode":"bd1555838e73114a","toSide":"left"},
+		{"id":"319e5a14218c683c","fromNode":"a66e521cb8b3cf5d","fromSide":"bottom","toNode":"9da33c6dd006eb61","toSide":"top"},
+		{"id":"787b1aa980248dd3","fromNode":"e85bd4120295a4d8","fromSide":"left","toNode":"b35954fb7a808c02","toSide":"right"},
+		{"id":"c5f1335cea72a142","fromNode":"b35954fb7a808c02","fromSide":"left","toNode":"40570872c92212df","toSide":"right"},
+		{"id":"a0e21a4c074137eb","fromNode":"6a57b40b30aaded8","fromSide":"bottom","toNode":"2a8d28901b78a379","toSide":"top"},
+		{"id":"e39d3b0a44a6af8e","fromNode":"4c68e1d63ea50600","fromSide":"top","toNode":"2a8d28901b78a379","toSide":"bottom"}
+	]
+}

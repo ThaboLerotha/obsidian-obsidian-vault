@@ -1,0 +1,1 @@
+Individuals face an economizing problem. Because their wants ex- ceed their incomes, they must decide what to purchase and what to forgo. Society also faces an economizing problem. Societal wants exceed the available resources necessary to fulfill them. Society therefore must decide what to produce and what to forgo.
