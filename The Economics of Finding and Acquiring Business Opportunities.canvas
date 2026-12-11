@@ -1,614 +1,79 @@
 {
-  "nodes": [
-    {
-      "id": "a100000000000001",
-      "type": "text",
-      "text": "THE ECONOMICS OF FINDING & ACQUIRING BUSINESS OPPORTUNITIES",
-      "x": 650,
-      "y": -520,
-      "width": 1500,
-      "height": 110,
-      "color": "5"
-    },
-    {
-      "id": "a100000000000002",
-      "type": "text",
-      "text": "THE BIG IDEA\nUnderstand the demand → understand the businesses serving it → find a specific business with a problem worth solving → offer a solution you can deliver.",
-      "x": 650,
-      "y": -370,
-      "width": 1500,
-      "height": 145,
-      "color": "3"
-    },
-    {
-      "id": "a100000000000010",
-      "type": "group",
-      "label": "LAYER 1 — HUMAN DEMAND\nWhy do people spend money?",
-      "x": 0,
-      "y": 0,
-      "width": 1120,
-      "height": 1720,
-      "color": "5"
-    },
-    {
-      "id": "a100000000000011",
-      "type": "group",
-      "label": "LAYER 2 — BUSINESS DEMAND\nWhat must businesses do to serve that demand?",
-      "x": 1280,
-      "y": 0,
-      "width": 1120,
-      "height": 1720,
-      "color": "4"
-    },
-    {
-      "id": "a100000000000012",
-      "type": "group",
-      "label": "LAYER 3 — INDIVIDUAL PROSPECTING\nWhich businesses can I help, and will they pay?",
-      "x": 2560,
-      "y": 0,
-      "width": 1240,
-      "height": 1720,
-      "color": "3"
-    },
-    {
-      "id": "a100000000000020",
-      "type": "text",
-      "text": "START HERE\nPeople have wants, limited resources and choices about where to spend their money.",
-      "x": 180,
-      "y": 100,
-      "width": 760,
-      "height": 130,
-      "color": "5"
-    },
-    {
-      "id": "a100000000000021",
-      "type": "file",
-      "file": "unorganised stuff/What is economics.md",
-      "x": 80,
-      "y": 300,
-      "width": 340,
-      "height": 250
-    },
-    {
-      "id": "a100000000000022",
-      "type": "file",
-      "file": "unorganised stuff/the economic problem.md",
-      "x": 470,
-      "y": 300,
-      "width": 340,
-      "height": 250
-    },
-    {
-      "id": "a100000000000023",
-      "type": "text",
-      "text": "SCARCITY & CHOICE\nResources are limited, so people choose which wants to satisfy. Spending reveals some of those choices.",
-      "x": 180,
-      "y": 610,
-      "width": 760,
-      "height": 140
-    },
-    {
-      "id": "a100000000000024",
-      "type": "text",
-      "text": "NEEDS, WANTS & DESIRES\nWhat outcome is someone trying to achieve? What discomfort, aspiration or job makes a solution valuable?",
-      "x": 180,
-      "y": 800,
-      "width": 760,
-      "height": 160
-    },
-    {
-      "id": "a100000000000025",
-      "type": "file",
-      "file": "needs and wants/alex hormozi.canvas",
-      "x": 80,
-      "y": 1010,
-      "width": 340,
-      "height": 260
-    },
-    {
-      "id": "a100000000000026",
-      "type": "text",
-      "text": "DEMAND & PURCHASES\nDemand is not just wanting something: it involves willingness and ability to buy. Look for actual transactions and evidence of spending.",
-      "x": 470,
-      "y": 1010,
-      "width": 440,
-      "height": 180
-    },
-    {
-      "id": "a100000000000027",
-      "type": "text",
-      "text": "COMPETING SOLUTIONS\nDifferent products and services compete to satisfy related desires. Study the alternatives customers already use—not every product in existence.",
-      "x": 180,
-      "y": 1300,
-      "width": 760,
-      "height": 160
-    },
-    {
-      "id": "a100000000000028",
-      "type": "text",
-      "text": "CUSTOMER COMMUNICATION\nAwareness = what people know. Sophistication = how familiar they are with competing claims and solutions. These shape how a business communicates.",
-      "x": 180,
-      "y": 1510,
-      "width": 760,
-      "height": 160
-    },
-    {
-      "id": "a100000000000030",
-      "type": "text",
-      "text": "BRIDGE TO LAYER 2\nBusinesses organise resources to serve demand. Their activities, choices and competition are responses to the market.",
-      "x": 1460,
-      "y": 100,
-      "width": 760,
-      "height": 140,
-      "color": "4"
-    },
-    {
-      "id": "a100000000000031",
-      "type": "text",
-      "text": "BUSINESS MODEL\nHow does this business create value, deliver it and capture revenue? Who pays, for what, and how often?",
-      "x": 1460,
-      "y": 310,
-      "width": 760,
-      "height": 150
-    },
-    {
-      "id": "a100000000000032",
-      "type": "file",
-      "file": "unorganised stuff/how trading works.md",
-      "x": 1360,
-      "y": 540,
-      "width": 340,
-      "height": 250
-    },
-    {
-      "id": "a100000000000033",
-      "type": "file",
-      "file": "unorganised stuff/what the market an compettion tell us.md",
-      "x": 1750,
-      "y": 540,
-      "width": 440,
-      "height": 250
-    },
-    {
-      "id": "a100000000000034",
-      "type": "text",
-      "text": "REVENUE-GENERATING ACTIVITIES\nWhat must the business repeatedly do to make money?\n• Attract attention and acquire customers\n• Convert interest into purchases\n• Deliver the product or service\n• Retain customers and encourage repeat purchases",
-      "x": 1460,
-      "y": 850,
-      "width": 760,
-      "height": 230
-    },
-    {
-      "id": "a100000000000035",
-      "type": "text",
-      "text": "MARKET & COMPETITIVE SIGNALS\nObserve what businesses are doing more of: hiring, advertising, launching products, expanding channels, discounting, investing or changing offers.\nThese are clues about priorities—not proof of success.",
-      "x": 1460,
-      "y": 1140,
-      "width": 760,
-      "height": 220
-    },
-    {
-      "id": "a100000000000036",
-      "type": "text",
-      "text": "BUSINESS OBJECTIVES & CONSTRAINTS\nWhat are they trying to improve? What limits them—time, money, skills, capacity, conversion, retention, operations or competition?",
-      "x": 1460,
-      "y": 1410,
-      "width": 760,
-      "height": 190
-    },
-    {
-      "id": "a100000000000040",
-      "type": "text",
-      "text": "BRIDGE TO LAYER 3\nA market trend is not a client. A category-level problem is not yet a buying opportunity. Move from the pattern to a particular company.",
-      "x": 2760,
-      "y": 100,
-      "width": 840,
-      "height": 140,
-      "color": "3"
-    },
-    {
-      "id": "a100000000000041",
-      "type": "text",
-      "text": "1. CHOOSE A MARKET & BUSINESS TYPE\nUse Layer 1 and 2 to choose a market with real activity, businesses and relevant commercial problems.",
-      "x": 2760,
-      "y": 310,
-      "width": 840,
-      "height": 145
-    },
-    {
-      "id": "a100000000000042",
-      "type": "text",
-      "text": "2. FIND INDIVIDUAL BUSINESSES\nBuild a prospect list. Look for evidence they participate in the activity you are researching.",
-      "x": 2760,
-      "y": 520,
-      "width": 840,
-      "height": 130
-    },
-    {
-      "id": "a100000000000043",
-      "type": "text",
-      "text": "3. INVESTIGATE THE BUSINESS\nStudy its offer, customer journey, marketing, sales process, operations and existing solutions. Understand its context before calling something a mistake.",
-      "x": 2760,
-      "y": 720,
-      "width": 840,
-      "height": 170
-    },
-    {
-      "id": "a100000000000044",
-      "type": "text",
-      "text": "4. DIAGNOSE A SPECIFIC PROBLEM\nWhat is happening? What should be happening? What is the gap? What evidence suggests the gap matters?",
-      "x": 2760,
-      "y": 960,
-      "width": 840,
-      "height": 145
-    },
-    {
-      "id": "a100000000000045",
-      "type": "text",
-      "text": "5. COMMERCIALLY VALIDATE\nDoes the business recognise the problem? Does it affect an important outcome? Is solving it worth the cost? Is there budget, urgency and willingness to act?",
-      "x": 2760,
-      "y": 1170,
-      "width": 840,
-      "height": 180,
-      "color": "2"
-    },
-    {
-      "id": "a100000000000046",
-      "type": "text",
-      "text": "6. MATCH THE PROBLEM TO YOUR CAPABILITIES\nCan I credibly solve it with copywriting, email, automation, landing pages, ads, creative or another skill? If not, learn, partner or move on.",
-      "x": 2760,
-      "y": 1430,
-      "width": 840,
-      "height": 170
-    },
-    {
-      "id": "a100000000000047",
-      "type": "text",
-      "text": "7. DEMONSTRATE VALUE & SELL\nUse a relevant observation, sample, trial, audit or small first step. Then make a clear offer, follow up and learn from the response.",
-      "x": 2760,
-      "y": 1680,
-      "width": 840,
-      "height": 170
-    },
-    {
-      "id": "a100000000000050",
-      "type": "text",
-      "text": "WHERE YOUR EXISTING STUDIES FIT",
-      "x": 500,
-      "y": 1950,
-      "width": 1150,
-      "height": 80,
-      "color": "5"
-    },
-    {
-      "id": "a100000000000051",
-      "type": "text",
-      "text": "ECONOMICS\nScarcity • choice • exchange • money • resources • production",
-      "x": 0,
-      "y": 2080,
-      "width": 540,
-      "height": 130
-    },
-    {
-      "id": "a100000000000052",
-      "type": "text",
-      "text": "NEEDS, WANTS & SCHWARTZ\nDesires • awareness • sophistication • existing demand • communication",
-      "x": 600,
-      "y": 2080,
-      "width": 540,
-      "height": 130
-    },
-    {
-      "id": "a100000000000053",
-      "type": "text",
-      "text": "COMPETITION & BUSINESS MODELS\nMarket signals • trading • revenue activities • objectives • constraints",
-      "x": 1200,
-      "y": 2080,
-      "width": 540,
-      "height": 130
-    },
-    {
-      "id": "a100000000000054",
-      "type": "text",
-      "text": "HORMOZI & MARKETING EXECUTION\nLead magnets • reveal the problem • samples/trials • email • ads • outreach",
-      "x": 1800,
-      "y": 2080,
-      "width": 600,
-      "height": 130
-    },
-    {
-      "id": "a100000000000055",
-      "type": "text",
-      "text": "THE IMPORTANT DISTINCTIONS",
-      "x": 500,
-      "y": 2320,
-      "width": 1150,
-      "height": 80,
-      "color": "5"
-    },
-    {
-      "id": "a100000000000056",
-      "type": "text",
-      "text": "Demand ≠ awareness\nAwareness describes what customers know; demand concerns willingness and ability to buy.",
-      "x": 0,
-      "y": 2450,
-      "width": 540,
-      "height": 130
-    },
-    {
-      "id": "a100000000000057",
-      "type": "text",
-      "text": "Competition ≠ guaranteed profit\nCompetition signals perceived opportunity. Validate actual purchasing and business economics.",
-      "x": 600,
-      "y": 2450,
-      "width": 540,
-      "height": 130
-    },
-    {
-      "id": "a100000000000058",
-      "type": "text",
-      "text": "A weakness ≠ a buying opportunity\nA problem must matter, be recognised and be worth paying to solve.",
-      "x": 1200,
-      "y": 2450,
-      "width": 540,
-      "height": 130
-    },
-    {
-      "id": "a100000000000059",
-      "type": "text",
-      "text": "A service ≠ the starting point\nStart with the problem. Choose the service only after understanding what would solve it.",
-      "x": 1800,
-      "y": 2450,
-      "width": 600,
-      "height": 130
-    },
-    {
-      "id": "a100000000000060",
-      "type": "text",
-      "text": "THE WHOLE SYSTEM IN ONE SENTENCE\nPeople create demand → businesses organise to serve it → competition and constraints shape what businesses do → you investigate specific companies → validate a valuable problem → match it to a solution you can deliver → earn the client's business.",
-      "x": 650,
-      "y": 2700,
-      "width": 2500,
-      "height": 180,
-      "color": "3"
-    },
-    {
-      "id": "a100000000000061",
-      "type": "text",
-      "text": "RESEARCH LOOP\nWhat you learn from individual businesses should update your understanding of the market and business category. The model is a sequence for starting research—not a one-way tunnel. Keep testing your assumptions against evidence.",
-      "x": 650,
-      "y": 2940,
-      "width": 2500,
-      "height": 150,
-      "color": "4"
-    }
-  ],
-  "edges": [
-    {
-      "id": "b200000000000001",
-      "fromNode": "a100000000000020",
-      "toNode": "a100000000000021",
-      "fromSide": "right",
-      "toSide": "left"
-    },
-    {
-      "id": "b200000000000002",
-      "fromNode": "a100000000000020",
-      "toNode": "a100000000000022",
-      "fromSide": "right",
-      "toSide": "left"
-    },
-    {
-      "id": "b200000000000003",
-      "fromNode": "a100000000000021",
-      "toNode": "a100000000000023",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000004",
-      "fromNode": "a100000000000022",
-      "toNode": "a100000000000023",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000005",
-      "fromNode": "a100000000000023",
-      "toNode": "a100000000000024",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000006",
-      "fromNode": "a100000000000024",
-      "toNode": "a100000000000025",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000007",
-      "fromNode": "a100000000000024",
-      "toNode": "a100000000000026",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000008",
-      "fromNode": "a100000000000025",
-      "toNode": "a100000000000027",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000009",
-      "fromNode": "a100000000000026",
-      "toNode": "a100000000000027",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000010",
-      "fromNode": "a100000000000027",
-      "toNode": "a100000000000028",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000011",
-      "fromNode": "a100000000000028",
-      "toNode": "a100000000000030",
-      "fromSide": "right",
-      "toSide": "left",
-      "label": "DEMAND SHAPES THE MARKET"
-    },
-    {
-      "id": "b200000000000012",
-      "fromNode": "a100000000000030",
-      "toNode": "a100000000000031",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000013",
-      "fromNode": "a100000000000031",
-      "toNode": "a100000000000032",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000014",
-      "fromNode": "a100000000000031",
-      "toNode": "a100000000000033",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000015",
-      "fromNode": "a100000000000032",
-      "toNode": "a100000000000034",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000016",
-      "fromNode": "a100000000000033",
-      "toNode": "a100000000000035",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000017",
-      "fromNode": "a100000000000034",
-      "toNode": "a100000000000036",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000018",
-      "fromNode": "a100000000000035",
-      "toNode": "a100000000000036",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000019",
-      "fromNode": "a100000000000036",
-      "toNode": "a100000000000040",
-      "fromSide": "right",
-      "toSide": "left",
-      "label": "BUSINESS CONTEXT GUIDES PROSPECTING"
-    },
-    {
-      "id": "b200000000000020",
-      "fromNode": "a100000000000040",
-      "toNode": "a100000000000041",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000021",
-      "fromNode": "a100000000000041",
-      "toNode": "a100000000000042",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000022",
-      "fromNode": "a100000000000042",
-      "toNode": "a100000000000043",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000023",
-      "fromNode": "a100000000000043",
-      "toNode": "a100000000000044",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000024",
-      "fromNode": "a100000000000044",
-      "toNode": "a100000000000045",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000025",
-      "fromNode": "a100000000000045",
-      "toNode": "a100000000000046",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000026",
-      "fromNode": "a100000000000046",
-      "toNode": "a100000000000047",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000027",
-      "fromNode": "a100000000000047",
-      "toNode": "a100000000000060",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000028",
-      "fromNode": "a100000000000051",
-      "toNode": "a100000000000056",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000029",
-      "fromNode": "a100000000000052",
-      "toNode": "a100000000000057",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000030",
-      "fromNode": "a100000000000053",
-      "toNode": "a100000000000058",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000031",
-      "fromNode": "a100000000000054",
-      "toNode": "a100000000000059",
-      "fromSide": "bottom",
-      "toSide": "top"
-    },
-    {
-      "id": "b200000000000032",
-      "fromNode": "a100000000000060",
-      "toNode": "a100000000000061",
-      "fromSide": "bottom",
-      "toSide": "top"
-    }
-  ]
+	"nodes":[
+		{"id":"a100000000000001","type":"text","text":"THE ECONOMICS OF FINDING & ACQUIRING BUSINESS OPPORTUNITIES","x":650,"y":-520,"width":1500,"height":110,"color":"5"},
+		{"id":"a100000000000002","type":"text","text":"THE BIG IDEA\nUnderstand the demand → understand the businesses serving it → find a specific business with a problem worth solving → offer a solution you can deliver.","x":650,"y":-370,"width":1500,"height":145,"color":"3"},
+		{"id":"a100000000000010","type":"group","label":"LAYER 1 — HUMAN DEMAND\nWhy do people spend money?","x":0,"y":0,"width":1120,"height":1720,"color":"5"},
+		{"id":"a100000000000011","type":"group","label":"LAYER 2 — BUSINESS DEMAND\nWhat must businesses do to serve that demand?","x":1280,"y":0,"width":1120,"height":1720,"color":"4"},
+		{"id":"a100000000000012","type":"group","label":"LAYER 3 — INDIVIDUAL PROSPECTING\nWhich businesses can I help, and will they pay?","x":2560,"y":0,"width":1240,"height":1720,"color":"3"},
+		{"id":"a100000000000020","type":"text","text":"START HERE\nPeople have wants, limited resources and choices about where to spend their money.","x":180,"y":100,"width":760,"height":130,"color":"5"},
+		{"id":"a100000000000021","type":"file","file":"unorganised stuff/What is economics.md","x":80,"y":300,"width":340,"height":250},
+		{"id":"a100000000000022","type":"file","file":"unorganised stuff/the economic problem.md","x":470,"y":300,"width":340,"height":250},
+		{"id":"a100000000000023","type":"text","text":"SCARCITY & CHOICE\nResources are limited, so people choose which wants to satisfy. Spending reveals some of those choices.","x":180,"y":610,"width":760,"height":140},
+		{"id":"a100000000000024","type":"text","text":"NEEDS, WANTS & DESIRES\nWhat outcome is someone trying to achieve? What discomfort, aspiration or job makes a solution valuable?","x":180,"y":800,"width":760,"height":160},
+		{"id":"a100000000000025","type":"file","file":"needs and wants/alex hormozi.canvas","x":80,"y":1010,"width":340,"height":260},
+		{"id":"a100000000000026","type":"text","text":"DEMAND & PURCHASES\nDemand is not just wanting something: it involves willingness and ability to buy. Look for actual transactions and evidence of spending.","x":470,"y":1010,"width":440,"height":180},
+		{"id":"a100000000000027","type":"text","text":"COMPETING SOLUTIONS\nDifferent products and services compete to satisfy related desires. Study the alternatives customers already use—not every product in existence.","x":180,"y":1300,"width":760,"height":160},
+		{"id":"a100000000000028","type":"text","text":"CUSTOMER COMMUNICATION\nAwareness = what people know. Sophistication = how familiar they are with competing claims and solutions. These shape how a business communicates.","x":180,"y":1510,"width":760,"height":160},
+		{"id":"a100000000000030","type":"text","text":"BRIDGE TO LAYER 2\nBusinesses organise resources to serve demand. Their activities, choices and competition are responses to the market.","x":1460,"y":100,"width":760,"height":140,"color":"4"},
+		{"id":"a100000000000031","type":"text","text":"BUSINESS MODEL\nHow does this business create value, deliver it and capture revenue? Who pays, for what, and how often?","x":1460,"y":310,"width":760,"height":150},
+		{"id":"a100000000000032","type":"file","file":"unorganised stuff/how trading works.md","x":1360,"y":540,"width":340,"height":250},
+		{"id":"a100000000000033","type":"file","file":"unorganised stuff/what the market an compettion tell us.md","x":1750,"y":540,"width":440,"height":250},
+		{"id":"a100000000000034","type":"text","text":"REVENUE-GENERATING ACTIVITIES\nWhat must the business repeatedly do to make money?\n• Attract attention and acquire customers\n• Convert interest into purchases\n• Deliver the product or service\n• Retain customers and encourage repeat purchases","x":1460,"y":850,"width":760,"height":230},
+		{"id":"a100000000000035","type":"text","text":"MARKET & COMPETITIVE SIGNALS\nObserve what businesses are doing more of: hiring, advertising, launching products, expanding channels, discounting, investing or changing offers.\nThese are clues about priorities—not proof of success.","x":1460,"y":1140,"width":760,"height":220},
+		{"id":"a100000000000036","type":"text","text":"BUSINESS OBJECTIVES & CONSTRAINTS\nWhat are they trying to improve? What limits them—time, money, skills, capacity, conversion, retention, operations or competition?","x":1460,"y":1410,"width":760,"height":190},
+		{"id":"a100000000000040","type":"text","text":"BRIDGE TO LAYER 3\nA market trend is not a client. A category-level problem is not yet a buying opportunity. Move from the pattern to a particular company.","x":2760,"y":100,"width":840,"height":140,"color":"3"},
+		{"id":"a100000000000041","type":"text","text":"1. CHOOSE A MARKET & BUSINESS TYPE\nUse Layer 1 and 2 to choose a market with real activity, businesses and relevant commercial problems.","x":2760,"y":310,"width":840,"height":145},
+		{"id":"a100000000000042","type":"text","text":"2. FIND INDIVIDUAL BUSINESSES\nBuild a prospect list. Look for evidence they participate in the activity you are researching.","x":2760,"y":520,"width":840,"height":130},
+		{"id":"a100000000000043","type":"text","text":"3. INVESTIGATE THE BUSINESS\nStudy its offer, customer journey, marketing, sales process, operations and existing solutions. Understand its context before calling something a mistake.","x":2760,"y":720,"width":840,"height":170},
+		{"id":"a100000000000044","type":"text","text":"4. DIAGNOSE A SPECIFIC PROBLEM\nWhat is happening? What should be happening? What is the gap? What evidence suggests the gap matters?","x":2760,"y":960,"width":840,"height":145},
+		{"id":"a100000000000045","type":"text","text":"5. COMMERCIALLY VALIDATE\nDoes the business recognise the problem? Does it affect an important outcome? Is solving it worth the cost? Is there budget, urgency and willingness to act?","x":2760,"y":1170,"width":840,"height":180,"color":"2"},
+		{"id":"a100000000000046","type":"text","text":"6. MATCH THE PROBLEM TO YOUR CAPABILITIES\nCan I credibly solve it with copywriting, email, automation, landing pages, ads, creative or another skill? If not, learn, partner or move on.","x":2760,"y":1430,"width":840,"height":170},
+		{"id":"a100000000000047","type":"text","text":"7. DEMONSTRATE VALUE & SELL\nUse a relevant observation, sample, trial, audit or small first step. Then make a clear offer, follow up and learn from the response.","x":2760,"y":1680,"width":840,"height":170},
+		{"id":"a100000000000050","type":"text","text":"WHERE YOUR EXISTING STUDIES FIT","x":500,"y":1950,"width":1150,"height":80,"color":"5"},
+		{"id":"a100000000000051","type":"text","text":"ECONOMICS\nScarcity • choice • exchange • money • resources • production","x":0,"y":2080,"width":540,"height":130},
+		{"id":"a100000000000052","type":"text","text":"NEEDS, WANTS & SCHWARTZ\nDesires • awareness • sophistication • existing demand • communication","x":600,"y":2080,"width":540,"height":130},
+		{"id":"a100000000000053","type":"text","text":"COMPETITION & BUSINESS MODELS\nMarket signals • trading • revenue activities • objectives • constraints","x":1200,"y":2080,"width":540,"height":130},
+		{"id":"a100000000000054","type":"text","text":"HORMOZI & MARKETING EXECUTION\nLead magnets • reveal the problem • samples/trials • email • ads • outreach","x":1800,"y":2080,"width":600,"height":130},
+		{"id":"a100000000000055","type":"text","text":"THE IMPORTANT DISTINCTIONS","x":500,"y":2320,"width":1150,"height":80,"color":"5"},
+		{"id":"a100000000000056","type":"text","text":"Demand ≠ awareness\nAwareness describes what customers know; demand concerns willingness and ability to buy.","x":0,"y":2450,"width":540,"height":130},
+		{"id":"a100000000000057","type":"text","text":"Competition ≠ guaranteed profit\nCompetition signals perceived opportunity. Validate actual purchasing and business economics.","x":600,"y":2450,"width":540,"height":130},
+		{"id":"a100000000000058","type":"text","text":"A weakness ≠ a buying opportunity\nA problem must matter, be recognised and be worth paying to solve.","x":1200,"y":2450,"width":540,"height":130},
+		{"id":"a100000000000059","type":"text","text":"A service ≠ the starting point\nStart with the problem. Choose the service only after understanding what would solve it.","x":1800,"y":2450,"width":600,"height":130},
+		{"id":"a100000000000060","type":"text","text":"THE WHOLE SYSTEM IN ONE SENTENCE\nPeople create demand → businesses organise to serve it → competition and constraints shape what businesses do → you investigate specific companies → validate a valuable problem → match it to a solution you can deliver → earn the client's business.","x":650,"y":2700,"width":2500,"height":180,"color":"3"},
+		{"id":"a100000000000061","type":"text","text":"RESEARCH LOOP\nWhat you learn from individual businesses should update your understanding of the market and business category. The model is a sequence for starting research—not a one-way tunnel. Keep testing your assumptions against evidence.","x":650,"y":2940,"width":2500,"height":150,"color":"4"}
+	],
+	"edges":[
+		{"id":"b200000000000001","fromNode":"a100000000000020","toNode":"a100000000000021","fromSide":"right","toSide":"left"},
+		{"id":"b200000000000002","fromNode":"a100000000000020","toNode":"a100000000000022","fromSide":"right","toSide":"left"},
+		{"id":"b200000000000003","fromNode":"a100000000000021","toNode":"a100000000000023","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000004","fromNode":"a100000000000022","toNode":"a100000000000023","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000005","fromNode":"a100000000000023","toNode":"a100000000000024","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000006","fromNode":"a100000000000024","toNode":"a100000000000025","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000007","fromNode":"a100000000000024","toNode":"a100000000000026","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000008","fromNode":"a100000000000025","toNode":"a100000000000027","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000009","fromNode":"a100000000000026","toNode":"a100000000000027","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000010","fromNode":"a100000000000027","toNode":"a100000000000028","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000011","fromNode":"a100000000000028","toNode":"a100000000000030","fromSide":"right","toSide":"left","label":"DEMAND SHAPES THE MARKET"},
+		{"id":"b200000000000012","fromNode":"a100000000000030","toNode":"a100000000000031","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000013","fromNode":"a100000000000031","toNode":"a100000000000032","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000014","fromNode":"a100000000000031","toNode":"a100000000000033","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000015","fromNode":"a100000000000032","toNode":"a100000000000034","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000016","fromNode":"a100000000000033","toNode":"a100000000000035","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000017","fromNode":"a100000000000034","toNode":"a100000000000036","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000018","fromNode":"a100000000000035","toNode":"a100000000000036","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000019","fromNode":"a100000000000036","toNode":"a100000000000040","fromSide":"right","toSide":"left","label":"BUSINESS CONTEXT GUIDES PROSPECTING"},
+		{"id":"b200000000000020","fromNode":"a100000000000040","toNode":"a100000000000041","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000021","fromNode":"a100000000000041","toNode":"a100000000000042","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000022","fromNode":"a100000000000042","toNode":"a100000000000043","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000023","fromNode":"a100000000000043","toNode":"a100000000000044","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000024","fromNode":"a100000000000044","toNode":"a100000000000045","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000025","fromNode":"a100000000000045","toNode":"a100000000000046","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000026","fromNode":"a100000000000046","toNode":"a100000000000047","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000027","fromNode":"a100000000000047","toNode":"a100000000000060","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000028","fromNode":"a100000000000051","toNode":"a100000000000056","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000029","fromNode":"a100000000000052","toNode":"a100000000000057","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000030","fromNode":"a100000000000053","toNode":"a100000000000058","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000031","fromNode":"a100000000000054","toNode":"a100000000000059","fromSide":"bottom","toSide":"top"},
+		{"id":"b200000000000032","fromNode":"a100000000000060","toNode":"a100000000000061","fromSide":"bottom","toSide":"top"}
+	]
 }
