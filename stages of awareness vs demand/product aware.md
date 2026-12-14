@@ -1,5 +1,6 @@
 
 	Here your headline is faced with one of seven tasks: 
+	fight objections 
 	
 	a) To reinforce your prospects desire for your product;
 	b) To sharpen his image of the way your product satisfies that desire;
