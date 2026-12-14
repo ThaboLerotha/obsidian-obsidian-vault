@@ -5,6 +5,9 @@
 	
 	The three steps in the process are simple. Name the desire and/or its solution in your headline. Prove that that solution can be accomplished. And show that the mechanism of that accomplishment is contained in your product.
 most solutions of this kind are gettig this wrong.heree s
+- **Solution Aware:** "Most shampoos just wash flakes away. An antifungal ingredient targets a common cause of them. That's what ours is built around."
+- **Product Aware:** "Tried antifungal shampoos and hated how dry they left your hair? Here's how ours deals with that, and what customers noticed after four weeks."
+- **Most Aware:** "Your bottle is 20% off until Friday."
 
 the aim is to say what makes the solution to the problem possible[in a specific angle meaning it happens to who,what,where,when] ,and then aha your product convininetly does it 
 
