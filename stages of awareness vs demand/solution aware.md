@@ -4,7 +4,7 @@
 	Here the problem is two-fold. First, to pinpoint the ill-defined, as-yet-uncrystallized desire that is slowly spreading through great masses of people all over America. And second, to crystallize that desire, and its solution, so sharply and so dramatically that each and every prospect will recognize it at a glance.
 	
 	The three steps in the process are simple. Name the desire and/or its solution in your headline. Prove that that solution can be accomplished. And show that the mechanism of that accomplishment is contained in your product.
-most solutions of this kind are gettig this wrong.here is what my solut
+most solutions of this kind are gettig this wrong.here is what my solution does differently
 
 the aim is to say what makes the solution to the problem possible[in a specific angle meaning it happens to who,what,where,when] ,and then aha your product convininetly does it 
 
