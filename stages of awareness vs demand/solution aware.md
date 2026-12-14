@@ -1,4 +1,4 @@
-
+3. How to Introduce New Products
 	
 	The prospect either knows, or recognizes immediately, that he wants what the product does; but he doesn’t yet know that there is a product—your product—that will do it for him.
 	Here the problem is two-fold. First, to pinpoint the ill-defined, as-yet-uncrystallized desire that is slowly spreading through great masses of people all over America. And second, to crystallize that desire, and its solution, so sharply and so dramatically that each and every prospect will recognize it at a glance.
