@@ -14,3 +14,6 @@ the aim is to say what makes the solution to the problem possible[in a specific 
 |1. Value prop|"This is why us"|Video: hair and toes done in one timed visit|"WhatsApp to book"|
 |2. Solution aware|"What a good one looks like"|"3 signs of a clean pedicure", filmed in the salon|"Come see how we do it"|
 |3. Product aware|"Proof, and no need to worry"|A customer's comment, plus the price and how long it takes|"Book your slot"|
+- **Solution Aware:** "Most shampoos just wash flakes away. An antifungal ingredient targets a common cause of them. That's what ours is built around."
+- **Product Aware:** "Tried antifungal shampoos and hated how dry they left your hair? Here's how ours deals with that, and what customers noticed after four weeks."
+- **Most Aware:** "Your bottle is 20% off until Friday."
